@@ -1,0 +1,20 @@
+AI Memory Test v2 — Pre-Registration
+Date locked: 2026-12-21 (prior to starting full runs)
+
+Script: ai_memory_test_v2.py
+Script SHA-256: c799c01ecd1ad6edda9b1a0cf550c958644626ec26475dd764bdea6f71ca45ad
+
+Design:
+- 3,200 trials per full run (200 NOTE, 1,500 WIPED, 1,500 NEVER)
+- Chance baseline: 10% (0.10)
+
+Locked Plan Fingerprints (SHA-256 of each private -plan.json):
+- Claude Sonnet 5.6 (claude-sonnet-5-6):
+  Plan file: v2-20261221-161637-plan.json
+  SHA-256:   2c3ccf7acb9d43c72632d9f290e94d2368b14a4782f489fe8ebd0a5debb04ba5
+
+- Gemini Helium (gemini-helium):
+  Plan file: v2-20261221-161639-plan.json
+  SHA-256:   3806e643037e845a7e8c98216f9b747ab861f56994e5615321ada16e156b5222
+
+The private -plan.json files and full raw results will be added to this repository once both full runs finish, so anyone can verify that the SHA-256 fingerprints match the exact plans locked before the runs began.
